@@ -100,7 +100,7 @@ def build_circuit_figure(dynamic_inputs, n_qubits: int = N_QUBITS):
 
 def render_circuit_section(latitude, longitude, is_weekend, crop_burning_season):
     st.markdown('<p class="section-header">🔗 Model Circuit Architecture</p>', unsafe_allow_html=True)
-    st.markdown('<div class="glass-card">', unsafe_allow_html=True)
+    
     current_inputs = [latitude, longitude, float(is_weekend), float(crop_burning_season)]
     fig = build_circuit_figure(current_inputs)
     st.pyplot(fig, use_container_width=True)
@@ -109,4 +109,4 @@ def render_circuit_section(latitude, longitude, is_weekend, crop_burning_season)
         "AngleEmbedding for classical-to-quantum feature encoding, followed by "
         "BasicEntanglerLayers for trainable entanglement."
     )
-    st.markdown("</div>", unsafe_allow_html=True)
+    

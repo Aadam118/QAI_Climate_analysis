@@ -18,7 +18,7 @@ def render_feature_impact(live_weather, crop_burning_season, is_weekend, aqi_val
         '<p class="section-header">🧠 Live Feature Contribution (Local Sensitivity)</p>',
         unsafe_allow_html=True,
     )
-    st.markdown('<div class="glass-card">', unsafe_allow_html=True)
+    
 
     try:
         impacts = {
@@ -79,4 +79,4 @@ def render_feature_impact(live_weather, crop_burning_season, is_weekend, aqi_val
     except Exception:
         st.warning("Please run inference to generate feature contributions.")
 
-    st.markdown("</div>", unsafe_allow_html=True)
+    

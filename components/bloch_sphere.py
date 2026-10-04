@@ -78,7 +78,7 @@ def build_bloch_sphere(theta: float = 0.9, phi: float = 1.4):
 
 def render_bloch_section():
     st.markdown('<p class="section-header">🌐 Qubit State — Bloch Sphere</p>', unsafe_allow_html=True)
-    st.markdown('<div class="glass-card">', unsafe_allow_html=True)
+    
     b_col1, b_col2 = st.columns(2)
     with b_col1:
         theta = st.slider("θ (polar)", 0.0, float(np.pi), 0.9, 0.05, key="theta_slider")
@@ -87,4 +87,4 @@ def render_bloch_section():
     bloch_fig = build_bloch_sphere(theta, phi)
     st.plotly_chart(bloch_fig, use_container_width=True, config={"displayModeBar": False})
     st.caption("Drag to rotate. The gold vector represents a single qubit's state |ψ⟩.")
-    st.markdown("</div>", unsafe_allow_html=True)
+    
